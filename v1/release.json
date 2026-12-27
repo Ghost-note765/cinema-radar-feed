@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "latest_version": "1.0.0",
-  "published_at": "2026-12-27T05:30:00Z",
-  "notes": "Cinema Radar v1.0.0",
+  "published_at": "2026-12-27T14:55:00Z",
+  "notes": "映画电幕 v1.0.0",
   "downloads": {
     "android": "https://github.com/Ghost-note765/cinema-radar-feed/releases/latest",
     "macos": "https://github.com/Ghost-note765/cinema-radar-feed/releases/latest",
