@@ -1,11 +1,12 @@
 {
   "schema_version": 1,
-  "latest_version": "1.0.0",
-  "published_at": "2026-12-27T14:55:00Z",
-  "notes": "映画电幕 v1.0.0",
+  "latest_version": "1.1.0",
+  "published_at": "2026-12-28T12:35:20Z",
+  "notes": "映画电幕 v1.1.0：7日单次同步与分地区排片刷新日、WP7简略视图切换、大陆防风控提示、前端拆包减重",
   "downloads": {
     "android": "https://github.com/Ghost-note765/cinema-radar-feed/releases/latest",
     "macos": "https://github.com/Ghost-note765/cinema-radar-feed/releases/latest",
+    "windows": "https://github.com/Ghost-note765/cinema-radar-feed/releases/latest",
     "release_page": "https://github.com/Ghost-note765/cinema-radar-feed/releases/latest"
   }
 }
